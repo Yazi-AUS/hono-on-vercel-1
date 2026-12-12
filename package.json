@@ -2,6 +2,7 @@
   "name": "hono",
   "type": "module",
   "dependencies": {
+    "@vercel/speed-insights": "^2.1.1",
     "hono": "^4.8.9"
   },
   "devDependencies": {
